@@ -26,6 +26,7 @@ const CHARS = [
   { id: 11, name: 'Броненосец', desc: 'После удара время замирает: он на миг неуязвим дольше всех.', hp: 3, dmg: 3.3, speed: 0.95, tears: 2.4, range: 4.2, shotSize: 1.0, multishot: 1, orbitals: 0, luck: 1, color: '#9aa3b1', accent: '#5a6c8a', flags: { godAfterHit: true } },
   { id: 12, name: 'Пастырь', desc: 'Два верных дрона кружат рядом и ловят вражьи пули.', hp: 3, dmg: 3.2, speed: 1.0, tears: 2.5, range: 4.2, shotSize: 0.95, multishot: 1, orbitals: 2, luck: 1, color: '#c2b1d9', accent: '#b14ad9', flags: {} }
 ];
+
 // Поведения врагов: chase, fly, hover, hopper, spider, charger, turret, ghost, tank, bomber, host, spawner, berserker, mimic
 const ENEMIES = [
   { id: 1, name: 'Слезун', hp: 10, speed: 70, dmg: 0.5, r: 16, ai: 'chase', color: '#c48f7f', xp: 1 },
@@ -161,6 +162,7 @@ const LAYOUT_STRINGS = [
   '......1......',
   '..1...1...1..'
 ];
+
 function parseLayouts() {
   const layouts = [];
   for (let i = 0; i < LAYOUT_STRINGS.length; i += 7) {
