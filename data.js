@@ -141,3 +141,4 @@ const LAYOUTS = parseLayouts();
 
 // Сандбокс: список врагов для панели спавна
 const SANDBOX_ENEMIES = ENEMIES.map(function (e) { return { id: e.id, name: e.name }; });
+
